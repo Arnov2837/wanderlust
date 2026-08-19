@@ -2,6 +2,7 @@ import DeletDestination from "@/component/DeletDestination";
 import EidetDestination from "@/component/EidetDestination";
 import Link from "next/link";
 import React from "react";
+import {DateField, Label} from "@heroui/react";
 
 const DescriptionDetailPage = async ({ params }) => {
   const { id } = await params;
@@ -101,6 +102,7 @@ const DescriptionDetailPage = async ({ params }) => {
                     Departure
                   </p>
 
+
                   <p className="mt-1 text-xs font-bold text-gray-800">
                     {destination.departureDate}
                   </p>
@@ -141,7 +143,7 @@ const DescriptionDetailPage = async ({ params }) => {
 
               {/* Button */}
               <Link
-                href={`/mybooking?destination=${destination._id}`}
+                href={`/bookdestination${destination._id}`}
                 className="mt-4 w-full rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 py-3 text-center text-sm font-bold text-white shadow-lg shadow-cyan-100 transition duration-300 hover:-translate-y-0.5 hover:shadow-xl"
               >
                 Book This Trip →
